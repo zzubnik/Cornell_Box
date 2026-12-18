@@ -1,5 +1,6 @@
 # Cornell_Box
 A simulation of a Cornell box written in HTML (slop-coded)
+<br>https://en.wikipedia.org/wiki/Cornell_box
 
 <img width="538" height="538" alt="image" src="https://github.com/user-attachments/assets/680ea731-5740-4bcb-a2d1-c58551f192bf" />
 
